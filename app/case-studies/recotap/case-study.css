@@ -129,6 +129,7 @@ a{color:inherit;text-decoration:none}
 .k-tq{font-size:20px;line-height:28px;font-weight:500;color:rgb(var(--c-fg))}
 .k-tbody{font-size:16px;line-height:28px;color:var(--t7);flex:1}
 .k-testi .k-chip{border-color:rgb(var(--c-fg) / .12)}
+.k-key{color:rgb(var(--c-fg));font-weight:inherit}
 @media(max-width:900px){.k-testis{grid-template-columns:1fr;gap:56px}}
 .k-aside2{font-size:26px;line-height:32px;color:rgb(var(--c-fg));max-width:444px}
 .k-award{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:12px;padding:16px 24px;margin-top:24px;text-align:left;background:rgb(var(--c-fg) / .03)}
